@@ -11,7 +11,7 @@ int evalPostfix(const std::string& expr)
 	for (size_t i = 0; i < expr.size(); ++i)
 	{
 		/* 2. Look at the current character, which could be an integer, an operator ('+', '-', '*', or '/'),
-		 *    or even something else. In case it's an operator, we declare ints a and b.
+		 *    or even something else.
 		 */
 		char ch = expr[i];
 		/* 3. If we're dealing with a digit, convert it to an integer and push it onto the stack.
